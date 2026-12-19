@@ -1,15 +1,59 @@
-(()=>{
-const docs = [
- {name:'Nombres complexes',level:'Lycée',sub:'2e Bac Sciences maths',type:'Cours',description:'Forme algébrique, module, argument et forme exponentielle.',file:'nombres-complexes.pdf'},
- {name:'Étude de fonctions',level:'Lycée',sub:'1re / 2e Bac',type:'Exercices',description:'Domaine, variations, équations et étude d’une fonction quadratique.',file:'etude-fonctions.pdf'},
- {name:'Géométrie analytique',level:'Lycée',sub:'1re Bac Sciences maths',type:'Fiche',description:'Coordonnées, droites, déterminant et distance d’un point à une droite.',file:'geometrie-analytique.pdf'},
- {name:'Séries numériques',level:'CPGE',sub:'ECG / ECT',type:'Cours',description:'Convergence, sommes partielles et séries géométriques.',file:'series-numeriques.pdf'},
- {name:'Probabilités discrètes',level:'CPGE',sub:'ECG / ECT',type:'Exercices',description:'Tirages, variables aléatoires, espérance et indépendance.',file:'probabilites-discretes.pdf'},
- {name:'Matrices et systèmes',level:'CPGE',sub:'ECG / ECT',type:'Fiche',description:'Produit matriciel, inverse et résolution de systèmes linéaires.',file:'matrices-systemes.pdf'}
+"use strict";
+const levels=[
+ {name:"Collège",symbol:"√",description:"Calcul · algèbre · géométrie"},
+ {name:"Tronc commun",symbol:"ℝ",description:"Sciences"},
+ {name:"1re Bac SM",symbol:"f",description:"Sciences mathématiques"},
+ {name:"2e Bac SM",symbol:"∫",description:"Sciences mathématiques"},
+ {name:"ECT 1",symbol:"∀",description:"Prépa commerciale · 1re année"},
+ {name:"ECT 2",symbol:"Σ",description:"Prépa commerciale · 2e année"},
+ {name:"CPGE",symbol:"ℙ",description:"Ressources communes ECT / ECG"}
 ];
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];let level='Tous';const search=$('#search'),kind=$('#kind');const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-function render(){let q=normalize(search.value.trim());let selected=docs.filter(d=>(level==='Tous'||d.level===level)&&(kind.value==='Tous'||kind.value===d.type)&&normalize(`${d.name} ${d.description} ${d.sub} ${d.level} ${d.type}`).includes(q));$('#documents').replaceChildren(...selected.map(d=>{let item=document.createElement('article');item.className='document';item.innerHTML=`<div class="document-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div><span class="doc-type">${d.type==='Exercices'?'Exercices corrigés':d.type}</span><div class="doc-level">${d.sub}</div></div></div><h3>${d.name}</h3><p>${d.description}</p><div class="doc-actions"><a class="read" href="${d.file}" target="_blank" rel="noopener" aria-label="Consulter ${d.name}">Consulter</a><a class="download" href="${d.file}" download aria-label="Télécharger ${d.name}">Télécharger PDF</a></div>`;return item}));$('#result-count').textContent=`${selected.length} document${selected.length!==1?'s':''}`;$('#empty').hidden=selected.length>0;$$('.tab').forEach(b=>{let on=b.dataset.filter===level;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});}
-function setLevel(next){level=next;render()};$$('.tab').forEach(b=>b.addEventListener('click',()=>setLevel(b.dataset.filter)));$$('[data-level]').forEach(b=>b.addEventListener('click',()=>{setLevel(b.dataset.level);if(b.tagName==='BUTTON')$('#ressources').scrollIntoView({behavior:'smooth'});$$('.nav-link').forEach(n=>n.classList.toggle('selected',n.dataset.level===b.dataset.level))}));search.addEventListener('input',render);kind.addEventListener('change',render);$('#reset').addEventListener('click',()=>{search.value='';kind.value='Tous';setLevel('Tous')});$$('.nav-link').forEach(a=>a.addEventListener('click',()=>{$$('nav .nav-link').forEach(n=>n.classList.toggle('selected',n===a));$('.top').classList.remove('open');$('.menu').setAttribute('aria-expanded','false')}));$('.menu').addEventListener('click',()=>{let on=$('.top').classList.toggle('open');$('.menu').setAttribute('aria-expanded',String(on))});render();
-const canvas=$('#curve'), ctx=canvas.getContext('2d'), w=canvas.width,h=canvas.height;const left=-2.8,right=4.8,bot=-5.5,top=5.5,px=x=>25+(x-left)*(w-50)/(right-left),py=y=>15+(top-y)*(h-30)/(top-bot);ctx.strokeStyle='#dee7f0';ctx.lineWidth=1;for(let x=-2;x<=4;x++){ctx.beginPath();ctx.moveTo(px(x),15);ctx.lineTo(px(x),h-15);ctx.stroke()}for(let y=-5;y<=5;y++){ctx.beginPath();ctx.moveTo(25,py(y));ctx.lineTo(w-25,py(y));ctx.stroke()}ctx.strokeStyle='#8095ad';ctx.lineWidth=1.8;ctx.beginPath();ctx.moveTo(px(left),py(0));ctx.lineTo(px(right),py(0));ctx.moveTo(px(0),py(bot));ctx.lineTo(px(0),py(top));ctx.stroke();ctx.font='14px system-ui';ctx.fillStyle='#5d6e82';for(let x=-2;x<=4;x++){if(x!==0)ctx.fillText(x,px(x)-4,py(0)+19)}for(let y=-4;y<=4;y+=2){if(y!==0)ctx.fillText(y,px(0)+8,py(y)+5)}ctx.fillText('0',px(0)+7,py(0)+17);ctx.fillText('x',w-28,py(0)-7);ctx.fillText('y',px(0)+8,22);ctx.save();ctx.beginPath();ctx.rect(25,15,w-50,h-30);ctx.clip();ctx.strokeStyle='#1f4e84';ctx.lineWidth=3.5;ctx.beginPath();for(let x=left;x<=right;x+=.025){let y=x*x-2*x-3;x===left?ctx.moveTo(px(x),py(y)):ctx.lineTo(px(x),py(y))}ctx.stroke();ctx.restore();ctx.strokeStyle='#bd9448';ctx.lineWidth=1.5;ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(px(1),py(0));ctx.lineTo(px(1),py(-4));ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='#bd9448';for(let [x,y] of [[-1,0],[3,0],[1,-4]]){ctx.beginPath();ctx.arc(px(x),py(y),5,0,Math.PI*2);ctx.fill()}ctx.fillStyle='#99722b';ctx.font='bold 14px system-ui';ctx.fillText('S(1, −4)',px(1)+9,py(-4)+2);
-
-})();
+const byId=id=>document.getElementById(id);
+let docs=[],active="";
+const norm=s=>s.toLocaleLowerCase("fr").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function chooseLevel(level,scroll=true){active=level;render();if(scroll)byId("ressources").scrollIntoView({behavior:"smooth"});}
+function element(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;}
+function renderFilters(){
+ const panel=byId("level-filters");panel.replaceChildren();
+ for(const level of ["",...levels.map(l=>l.name)]){
+  const b=element("button",active===level?"active":"",level||"Tous les niveaux");
+  b.type="button";b.setAttribute("aria-pressed",String(active===level));
+  b.append(element("span","",String(docs.filter(d=>!level||d.level===level).length)));
+  b.addEventListener("click",()=>chooseLevel(level,false));panel.append(b);
+ }
+}
+function render(){
+ renderFilters();const terms=norm(byId("search").value.trim());const kind=byId("kind").value;
+ const filtered=docs.filter(d=>(!active||d.level===active)&&(!kind||d.kind===kind)&&(!terms||norm([d.title,d.chapter,d.kind,d.level].join(" ")).includes(terms)));
+ byId("result-info").textContent=filtered.length+" document"+(filtered.length===1?"":"s")+(active?" · "+active:"");
+ const target=byId("documents");target.replaceChildren();
+ if(!filtered.length){target.append(element("p","empty","Aucun document ne correspond à cette recherche."));return;}
+ const groups=new Map();
+ for(const level of levels.map(l=>l.name))for(const d of filtered.filter(p=>p.level===level)){
+  const label=(active?"":level+" · ")+d.chapter;
+  if(!groups.has(label))groups.set(label,[]);
+  groups.get(label).push(d);
+ }
+ for(const [group,list] of groups){
+  const section=element("section","topic-group");const heading=element("h3","topic-heading",group);
+  heading.append(element("span","",list.length+" PDF"));section.append(heading);
+  for(const d of list){
+   const row=element("article","document-row");row.append(element("span","pdf-icon","PDF"));
+   const text=element("div","doc-info");text.append(element("h4","doc-title",d.title),element("div","doc-meta",d.kind+(d.pages?" · "+d.pages+" page"+(d.pages===1?"":"s"):"")));row.append(text);
+   const buttons=element("div","doc-actions");const open=element("a","", "Consulter");open.href=d.file;open.target="_blank";open.rel="noopener";open.setAttribute("aria-label","Consulter "+d.title);
+   const download=element("a","download","Télécharger ↓");download.href=d.file;download.download="";download.setAttribute("aria-label","Télécharger "+d.title);buttons.append(open,download);row.append(buttons);section.append(row);
+  }
+  target.append(section);
+ }
+}
+async function start(){
+ try {
+  const response=await fetch("documents.json");if(!response.ok)throw Error("Documents");docs=await response.json();
+  const grid=byId("level-grid");
+  for(const l of levels){const card=element("button","level-card");card.type="button";card.append(element("span","symbol",l.symbol),element("strong","",l.name),element("small","",l.description),element("span","arrow","→"));card.addEventListener("click",()=>chooseLevel(l.name));grid.append(card);}
+  for(const type of ["Cours","Fiche","Formulaire","Exercices","Devoir","Corrigé"]){const option=element("option","",type);option.value=type;byId("kind").append(option);}
+  byId("search").addEventListener("input",render);byId("kind").addEventListener("change",render);
+  byId("reset").addEventListener("click",()=>{byId("kind").value="";byId("search").value="";chooseLevel("",false);});render();
+ }catch(e){byId("documents").append(element("p","empty","La bibliothèque est temporairement indisponible. Veuillez actualiser la page."));}
+}
+start();

@@ -1,0 +1,330 @@
+[
+  {
+    "file": "formulaire-cpge-enrichi.pdf",
+    "level": "CPGE",
+    "chapter": "Méthodes et concours",
+    "kind": "Formulaire",
+    "title": "Formulaire de mathématiques — préparation ISCAE et CNAEM",
+    "pages": 15
+  },
+  {
+    "file": "ect1-devoir-surveille.pdf",
+    "level": "ECT 1",
+    "chapter": "Logique et ensembles",
+    "kind": "Devoir",
+    "title": "Devoir surveillé de mathématiques",
+    "pages": 2
+  },
+  {
+    "file": "ect1-exercices-1-2.pdf",
+    "level": "ECT 1",
+    "chapter": "Logique et ensembles",
+    "kind": "Exercices",
+    "title": "Quantificateurs et ensembles — exercices 1 et 2",
+    "pages": 1
+  },
+  {
+    "file": "ect2-devoir-surveille-1.pdf",
+    "level": "ECT 2",
+    "chapter": "Analyse et algèbre",
+    "kind": "Devoir",
+    "title": "Devoir surveillé n° 1",
+    "pages": 2
+  },
+  {
+    "file": "1bac-ensembles-resume.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Ensembles et applications",
+    "kind": "Fiche",
+    "title": "Les ensembles — résumé en deux pages",
+    "pages": 2
+  },
+  {
+    "file": "1bac-ensembles-applications-serie.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Ensembles et applications",
+    "kind": "Exercices",
+    "title": "Série 3 — ensembles et applications",
+    "pages": 1
+  },
+  {
+    "file": "1bac-generalites-fonctions.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Fonctions",
+    "kind": "Cours",
+    "title": "Généralités sur les fonctions",
+    "pages": 1
+  },
+  {
+    "file": "1bac-fiche-fonctions.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Fonctions",
+    "kind": "Fiche",
+    "title": "Fiche de synthèse — fonctions",
+    "pages": 1
+  },
+  {
+    "file": "1bac-fonctions-usuelles.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Fonctions",
+    "kind": "Fiche",
+    "title": "Étude des fonctions usuelles",
+    "pages": 1
+  },
+  {
+    "file": "1bac-fonctions-activite.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Fonctions",
+    "kind": "Exercices",
+    "title": "Tableaux à compléter — fonctions usuelles",
+    "pages": 1
+  },
+  {
+    "file": "1bac-fonctions-f5-f7.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Fonctions",
+    "kind": "Exercices",
+    "title": "Fonctions usuelles — f5, f6 et f7",
+    "pages": 1
+  },
+  {
+    "file": "1bac-barycentre.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Géométrie",
+    "kind": "Fiche",
+    "title": "Barycentre dans le plan",
+    "pages": 1
+  },
+  {
+    "file": "1bac-geometrie-cours.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Géométrie",
+    "kind": "Cours",
+    "title": "Géométrie analytique dans le plan",
+    "pages": 6
+  },
+  {
+    "file": "1bac-geometrie-fiche.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Géométrie",
+    "kind": "Fiche",
+    "title": "Géométrie analytique — fiche de synthèse",
+    "pages": 1
+  },
+  {
+    "file": "1bac-suites-serie.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Suites",
+    "kind": "Exercices",
+    "title": "Suites numériques — série d’exercices",
+    "pages": 2
+  },
+  {
+    "file": "1bac-suites-une-page.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Suites",
+    "kind": "Exercices",
+    "title": "Suites numériques — exercices en une page",
+    "pages": 1
+  },
+  {
+    "file": "1bac-corrige-ds1.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Ensembles et logique",
+    "kind": "Corrigé",
+    "title": "Devoir surveillé n° 1 — corrigé",
+    "pages": 1
+  },
+  {
+    "file": "1bac-corrige-ds1-synthese.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Ensembles et logique",
+    "kind": "Corrigé",
+    "title": "Devoir surveillé n° 1 — solutions synthétiques",
+    "pages": 1
+  },
+  {
+    "file": "2bac-nombres-complexes-cours.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Nombres complexes",
+    "kind": "Cours",
+    "title": "Nombres complexes — cours complet",
+    "pages": 39
+  },
+  {
+    "file": "2bac-complexes-rappels.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Nombres complexes",
+    "kind": "Cours",
+    "title": "Nombres complexes — rappels et propriétés",
+    "pages": 7
+  },
+  {
+    "file": "2bac-etude-fonctions-fiche.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Analyse",
+    "kind": "Fiche",
+    "title": "Étude d’une fonction numérique — fiche A-Maths",
+    "pages": 1
+  },
+  {
+    "file": "2bac-etude-fonctions-methode.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Analyse",
+    "kind": "Fiche",
+    "title": "Étapes pour étudier une fonction",
+    "pages": 1
+  },
+  {
+    "file": "2bac-logarithme-exponentielle.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Analyse",
+    "kind": "Exercices",
+    "title": "Logarithme et exponentielle — série",
+    "pages": 3
+  },
+  {
+    "file": "2bac-analyse-rattrapage-2026.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Annales du bac",
+    "kind": "Exercices",
+    "title": "National 2026 — exercice d’analyse",
+    "pages": 2
+  },
+  {
+    "file": "2bac-national-2024-corrige.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Annales du bac",
+    "kind": "Corrigé",
+    "title": "National 2024 — session de rattrapage",
+    "pages": 4
+  },
+  {
+    "file": "tcs-devoir-surveille-2.pdf",
+    "level": "Tronc commun",
+    "chapter": "Calcul et ordre",
+    "kind": "Devoir",
+    "title": "Devoir surveillé n° 2 — types A et B",
+    "pages": 1
+  },
+  {
+    "file": "tcs-ds2-corrige.pdf",
+    "level": "Tronc commun",
+    "chapter": "Calcul et ordre",
+    "kind": "Corrigé",
+    "title": "Devoir surveillé n° 2 — correction",
+    "pages": 1
+  },
+  {
+    "file": "1ac-expressions-litterales-corrige.pdf",
+    "level": "Collège",
+    "chapter": "Calcul littéral",
+    "kind": "Corrigé",
+    "title": "1AC — expressions littérales",
+    "pages": 1
+  },
+  {
+    "file": "college-calcul-litteral-fiche.pdf",
+    "level": "Collège",
+    "chapter": "Calcul littéral",
+    "kind": "Fiche",
+    "title": "Calcul littéral et identités remarquables",
+    "pages": 1
+  },
+  {
+    "file": "college-calcul-litteral-serie.pdf",
+    "level": "Collège",
+    "chapter": "Calcul littéral",
+    "kind": "Exercices",
+    "title": "Calcul littéral — série n° 1",
+    "pages": 3
+  },
+  {
+    "file": "college-calcul-litteral-corrige.pdf",
+    "level": "Collège",
+    "chapter": "Calcul littéral",
+    "kind": "Corrigé",
+    "title": "Calcul littéral — solutions détaillées",
+    "pages": 3
+  },
+  {
+    "file": "3ac-racines-carrees.pdf",
+    "level": "Collège",
+    "chapter": "Nombres et calcul",
+    "kind": "Exercices",
+    "title": "3AC — rationaliser les dénominateurs",
+    "pages": 2
+  },
+  {
+    "file": "college-correction-calcul.pdf",
+    "level": "Collège",
+    "chapter": "Nombres et calcul",
+    "kind": "Corrigé",
+    "title": "Racines, fractions et calcul littéral",
+    "pages": 4
+  },
+  {
+    "file": "college-priorites-operatoires.pdf",
+    "level": "Collège",
+    "chapter": "Nombres et calcul",
+    "kind": "Corrigé",
+    "title": "Priorités opératoires — exercice 4",
+    "pages": 2
+  },
+  {
+    "file": "college-systemes-equations.pdf",
+    "level": "Collège",
+    "chapter": "Équations",
+    "kind": "Corrigé",
+    "title": "Systèmes d’équations — correction",
+    "pages": 3
+  },
+  {
+    "file": "series-numeriques.pdf",
+    "level": "CPGE",
+    "chapter": "Analyse",
+    "kind": "Cours",
+    "title": "Séries numériques — introduction",
+    "pages": null
+  },
+  {
+    "file": "probabilites-discretes.pdf",
+    "level": "CPGE",
+    "chapter": "Probabilités",
+    "kind": "Corrigé",
+    "title": "Probabilités discrètes — exercices corrigés",
+    "pages": null
+  },
+  {
+    "file": "matrices-systemes.pdf",
+    "level": "CPGE",
+    "chapter": "Algèbre",
+    "kind": "Fiche",
+    "title": "Matrices et systèmes linéaires",
+    "pages": null
+  },
+  {
+    "file": "etude-fonctions.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Analyse",
+    "kind": "Corrigé",
+    "title": "Étude de fonctions — exercices d’application",
+    "pages": null
+  },
+  {
+    "file": "nombres-complexes.pdf",
+    "level": "2e Bac SM",
+    "chapter": "Nombres complexes",
+    "kind": "Cours",
+    "title": "Nombres complexes — introduction",
+    "pages": null
+  },
+  {
+    "file": "geometrie-analytique.pdf",
+    "level": "1re Bac SM",
+    "chapter": "Géométrie",
+    "kind": "Fiche",
+    "title": "Géométrie analytique — les bases",
+    "pages": null
+  }
+]
